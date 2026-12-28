@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Список задач</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Список задач</h1>
+    <form id="new-task">
+      <label for="title">Назва задачі</label>
+      <div class="row">
+        <input id="title" name="title" aria-describedby="hint message" autocomplete="off">
+        <button type="submit" class="primary">Додати задачу</button>
+      </div>
+      <p id="hint">Від 1 до 60 символів.</p>
+      <p id="message" role="alert" hidden></p>
+    </form>
+    <section aria-label="Задачі">
+      <div class="toolbar">
+        <label for="status">Статус</label>
+        <select id="status">
+          <option value="all">Усі</option>
+          <option value="active">Активні</option>
+          <option value="done">Виконані</option>
+        </select>
+        <output id="count" aria-live="polite"></output>
+      </div>
+      <ul id="tasks" aria-label="Задачі за статусом"></ul>
+      <p id="empty">Немає задач.</p>
+    </section>
+  </main>
+</body>
+</html>

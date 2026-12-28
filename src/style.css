@@ -1,0 +1,48 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #182338;
+  background: #f1f4f8;
+  line-height: 1.55;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main {
+  width: min(680px, calc(100% - 32px));
+  margin: clamp(24px, 8vh, 80px) auto;
+  padding: clamp(20px, 5vw, 38px);
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 12px 38px #20355714;
+}
+h1 { margin: 0 0 24px; line-height: 1.2; }
+label { font-weight: 600; }
+.row, .toolbar, li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.row { margin-top: 6px; flex-wrap: wrap; }
+input, button, select {
+  border: 1px solid #aeb9cb;
+  border-radius: 8px;
+  background: white;
+  color: inherit;
+  padding: 8px 12px;
+  font: inherit;
+}
+input#title { flex: 1 1 190px; min-width: 0; }
+button, select, input[type="checkbox"] { cursor: pointer; }
+.primary { background: #1c4cb4; border-color: #1c4cb4; color: white; font-weight: 600; }
+:focus-visible { outline: 3px solid #3c70dc; outline-offset: 2px; }
+#hint, #empty, output { color: #4c5a70; font-size: .9rem; }
+#hint { margin: 6px 0 0; }
+#message { color: #92211f; margin: 8px 0 0; }
+section { border-top: 1px solid #e1e6ef; margin-top: 24px; padding-top: 17px; }
+.toolbar { flex-wrap: wrap; }
+output { margin-inline-start: auto; }
+ul { list-style: none; padding: 0; margin: 12px 0 0; }
+li { border-top: 1px solid #e1e6ef; padding: 10px 0; }
+li label { display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0; }
+li span { overflow-wrap: anywhere; }
+li input { flex: none; accent-color: #1c4cb4; }
+li input:checked + span { color: #4c5a70; text-decoration: line-through; }

@@ -1,0 +1,17 @@
+{
+  "name": "qa-testing-pract",
+  "version": "1.0.0",
+  "description": "Менеджер задач для практичної роботи з тестування",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test",
+    "test:unit": "node --experimental-test-coverage --test tests/white-box.test.js",
+    "test:browser": "node --test tests/browser.test.js",
+    "test:integration": "node --test --test-name-pattern=GB- tests/browser.test.js"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
